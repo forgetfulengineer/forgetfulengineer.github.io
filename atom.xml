@@ -12,7 +12,28 @@
   <rights>All rights reserved 2026, 健忘工程師</rights>
   <subtitle>forgetful engineer</subtitle>
   <title>健忘工程師</title>
-  <updated>2026-11-23T11:04:22.000Z</updated>
+  <updated>2026-12-07T08:46:16.000Z</updated>
+  <entry>
+    <author>
+      <name>健忘工程師</name>
+      <email>thatforgetfulengineer@gmail.com</email>
+    </author>
+    <category term="Other" scheme="https://forgetfulengineer.github.io/categories/Other/"/>
+    <category term="GitHub" scheme="https://forgetfulengineer.github.io/categories/Other/GitHub/"/>
+    <category term="github" scheme="https://forgetfulengineer.github.io/tags/github/"/>
+    <category term="develop" scheme="https://forgetfulengineer.github.io/tags/develop/"/>
+    <category term="ci/cd" scheme="https://forgetfulengineer.github.io/tags/ci-cd/"/>
+    <category term="conventional commits" scheme="https://forgetfulengineer.github.io/tags/conventional-commits/"/>
+    <category term="release-please" scheme="https://forgetfulengineer.github.io/tags/release-please/"/>
+    <category term="github action" scheme="https://forgetfulengineer.github.io/tags/github-action/"/>
+    <category term="github app" scheme="https://forgetfulengineer.github.io/tags/github-app/"/>
+    <id>https://forgetfulengineer.github.io/Other/GitHub/release-please-github-app-token-automated-release/</id>
+    <link href="https://forgetfulengineer.github.io/Other/GitHub/release-please-github-app-token-automated-release/"/>
+    <published>2026-12-07T08:46:16.000Z</published>
+    <summary>1.release-please 透過 Conventional Commits 分析 Git Commit 計算版本 2.自動產生 Changelog、更新專案版本資訊，並建立 Release PR 3.Release PR 合併後，建立 Git Tag 並發布 GitHub Release【GitHub】</summary>
+    <title>【GitHub】release-please 搭配 GitHub App Token 自動化 Tag 版本與 Release 發布</title>
+    <updated>2026-12-07T08:46:16.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>健忘工程師</name>
@@ -115,8 +136,8 @@
     </author>
     <category term="Backend" scheme="https://forgetfulengineer.github.io/categories/Backend/"/>
     <category term="Linux" scheme="https://forgetfulengineer.github.io/categories/Backend/Linux/"/>
-    <category term="backend" scheme="https://forgetfulengineer.github.io/tags/backend/"/>
     <category term="terminal" scheme="https://forgetfulengineer.github.io/tags/terminal/"/>
+    <category term="backend" scheme="https://forgetfulengineer.github.io/tags/backend/"/>
     <category term="linux" scheme="https://forgetfulengineer.github.io/tags/linux/"/>
     <category term="system" scheme="https://forgetfulengineer.github.io/tags/system/"/>
     <category term="security" scheme="https://forgetfulengineer.github.io/tags/security/"/>
@@ -155,6 +176,7 @@
     <category term="github" scheme="https://forgetfulengineer.github.io/tags/github/"/>
     <category term="develop" scheme="https://forgetfulengineer.github.io/tags/develop/"/>
     <category term="ci/cd" scheme="https://forgetfulengineer.github.io/tags/ci-cd/"/>
+    <category term="conventional commits" scheme="https://forgetfulengineer.github.io/tags/conventional-commits/"/>
     <id>https://forgetfulengineer.github.io/Other/Git/conventional-commits-commit-message-guide/</id>
     <link href="https://forgetfulengineer.github.io/Other/Git/conventional-commits-commit-message-guide/"/>
     <published>2026-08-19T02:09:00.000Z</published>
@@ -362,20 +384,5 @@
     <summary>1.簡潔、無需付費的跑步配速工具 2.自訂配速目標與語音回報 3.即時配速與時間儀表板 4.訓練總結，平均配速分、每公里分段數據表格 5.跑步配速助手使用教學 6.web app 的背景執行限制【Tool】</summary>
     <title>【Tool】使用 Gemini Canvas 製作跑步配速 APP</title>
     <updated>2026-03-05T02:46:47.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>健忘工程師</name>
-      <email>thatforgetfulengineer@gmail.com</email>
-    </author>
-    <category term="Other" scheme="https://forgetfulengineer.github.io/categories/Other/"/>
-    <category term="frontend" scheme="https://forgetfulengineer.github.io/tags/frontend/"/>
-    <category term="develop" scheme="https://forgetfulengineer.github.io/tags/develop/"/>
-    <id>https://forgetfulengineer.github.io/Other/analyzing-url-text-fragments/</id>
-    <link href="https://forgetfulengineer.github.io/Other/analyzing-url-text-fragments/"/>
-    <published>2026-02-24T05:31:53.000Z</published>
-    <summary>1.Text Fragments 允許透過 URL 直接定位並 highlight 網頁中的特定文字，無需依賴 HTML ID 屬性 2.語法結構支援單詞、範圍及上下文定位 3.要求導航必須由使用者觸發（例如點擊連結或在網址列輸入） 4.可透過 ::target-text 客製化反白樣式，不影響 DOM 結構【Html】</summary>
-    <title>【Develop】解析 URL Text Fragments #:~:text=</title>
-    <updated>2026-02-24T05:31:53.000Z</updated>
   </entry>
 </feed>
