@@ -12,7 +12,29 @@
   <rights>All rights reserved 2026, 健忘工程師</rights>
   <subtitle>forgetful engineer</subtitle>
   <title>健忘工程師</title>
-  <updated>2026-12-07T08:46:16.000Z</updated>
+  <updated>2026-12-31T07:40:40.000Z</updated>
+  <entry>
+    <author>
+      <name>健忘工程師</name>
+      <email>thatforgetfulengineer@gmail.com</email>
+    </author>
+    <category term="Backend" scheme="https://forgetfulengineer.github.io/categories/Backend/"/>
+    <category term="PHP" scheme="https://forgetfulengineer.github.io/categories/Backend/PHP/"/>
+    <category term="backend" scheme="https://forgetfulengineer.github.io/tags/backend/"/>
+    <category term="php" scheme="https://forgetfulengineer.github.io/tags/php/"/>
+    <category term="sapi" scheme="https://forgetfulengineer.github.io/tags/sapi/"/>
+    <category term="php-fpm" scheme="https://forgetfulengineer.github.io/tags/php-fpm/"/>
+    <category term="cgi" scheme="https://forgetfulengineer.github.io/tags/cgi/"/>
+    <category term="fastcgi" scheme="https://forgetfulengineer.github.io/tags/fastcgi/"/>
+    <category term="php-cgi" scheme="https://forgetfulengineer.github.io/tags/php-cgi/"/>
+    <category term="nginx" scheme="https://forgetfulengineer.github.io/tags/nginx/"/>
+    <id>https://forgetfulengineer.github.io/Backend/PHP/cgi-fastcgi-php-fpm-architecture/</id>
+    <link href="https://forgetfulengineer.github.io/Backend/PHP/cgi-fastcgi-php-fpm-architecture/"/>
+    <published>2026-12-31T07:40:40.000Z</published>
+    <summary>1.CGI是Web Server與外部程式的整合介面，傳統CGI會為每個請求啟動新的程式Process，帶來額外的啟動成本 2.FastCGI透過持續運作的Process，減少重複啟動的成本 3.PHP-FPM是FastCGI實作，對應FPM SAPI，額外具備Process管理、Worker Pool等能力【PHP】</summary>
+    <title>【PHP】CGI、FastCGI 與 PHP-FPM 的關係</title>
+    <updated>2026-12-31T07:40:40.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>健忘工程師</name>
@@ -41,10 +63,10 @@
     </author>
     <category term="Backend" scheme="https://forgetfulengineer.github.io/categories/Backend/"/>
     <category term="PHP" scheme="https://forgetfulengineer.github.io/categories/Backend/PHP/"/>
-    <category term="php" scheme="https://forgetfulengineer.github.io/tags/php/"/>
     <category term="backend" scheme="https://forgetfulengineer.github.io/tags/backend/"/>
-    <category term="php-fpm" scheme="https://forgetfulengineer.github.io/tags/php-fpm/"/>
+    <category term="php" scheme="https://forgetfulengineer.github.io/tags/php/"/>
     <category term="sapi" scheme="https://forgetfulengineer.github.io/tags/sapi/"/>
+    <category term="php-fpm" scheme="https://forgetfulengineer.github.io/tags/php-fpm/"/>
     <category term="cgi" scheme="https://forgetfulengineer.github.io/tags/cgi/"/>
     <id>https://forgetfulengineer.github.io/Backend/PHP/php-runtime-sapi/</id>
     <link href="https://forgetfulengineer.github.io/Backend/PHP/php-runtime-sapi/"/>
@@ -80,11 +102,11 @@
     </author>
     <category term="Backend" scheme="https://forgetfulengineer.github.io/categories/Backend/"/>
     <category term="PHP" scheme="https://forgetfulengineer.github.io/categories/Backend/PHP/"/>
-    <category term="php" scheme="https://forgetfulengineer.github.io/tags/php/"/>
     <category term="backend" scheme="https://forgetfulengineer.github.io/tags/backend/"/>
+    <category term="php" scheme="https://forgetfulengineer.github.io/tags/php/"/>
     <category term="security" scheme="https://forgetfulengineer.github.io/tags/security/"/>
-    <category term="php2shell" scheme="https://forgetfulengineer.github.io/tags/php2shell/"/>
     <category term="php-fpm" scheme="https://forgetfulengineer.github.io/tags/php-fpm/"/>
+    <category term="php2shell" scheme="https://forgetfulengineer.github.io/tags/php2shell/"/>
     <category term="vulnerability" scheme="https://forgetfulengineer.github.io/tags/vulnerability/"/>
     <id>https://forgetfulengineer.github.io/Backend/PHP/php2shell-php-security-vulnerability/</id>
     <link href="https://forgetfulengineer.github.io/Backend/PHP/php2shell-php-security-vulnerability/"/>
@@ -208,11 +230,11 @@
     </author>
     <category term="Backend" scheme="https://forgetfulengineer.github.io/categories/Backend/"/>
     <category term="Nodejs" scheme="https://forgetfulengineer.github.io/categories/Backend/Nodejs/"/>
-    <category term="backend" scheme="https://forgetfulengineer.github.io/tags/backend/"/>
     <category term="frontend" scheme="https://forgetfulengineer.github.io/tags/frontend/"/>
+    <category term="backend" scheme="https://forgetfulengineer.github.io/tags/backend/"/>
+    <category term="nodejs" scheme="https://forgetfulengineer.github.io/tags/nodejs/"/>
     <category term="javascript" scheme="https://forgetfulengineer.github.io/tags/javascript/"/>
     <category term="js" scheme="https://forgetfulengineer.github.io/tags/js/"/>
-    <category term="nodejs" scheme="https://forgetfulengineer.github.io/tags/nodejs/"/>
     <category term="nvm" scheme="https://forgetfulengineer.github.io/tags/nvm/"/>
     <id>https://forgetfulengineer.github.io/Backend/Nodejs/use-nvm-to-manage-nodejs-version/</id>
     <link href="https://forgetfulengineer.github.io/Backend/Nodejs/use-nvm-to-manage-nodejs-version/"/>
@@ -245,8 +267,8 @@
     </author>
     <category term="Backend" scheme="https://forgetfulengineer.github.io/categories/Backend/"/>
     <category term="Develop" scheme="https://forgetfulengineer.github.io/categories/Backend/Develop/"/>
-    <category term="backend" scheme="https://forgetfulengineer.github.io/tags/backend/"/>
     <category term="database" scheme="https://forgetfulengineer.github.io/tags/database/"/>
+    <category term="backend" scheme="https://forgetfulengineer.github.io/tags/backend/"/>
     <category term="develop" scheme="https://forgetfulengineer.github.io/tags/develop/"/>
     <category term="search engine" scheme="https://forgetfulengineer.github.io/tags/search-engine/"/>
     <category term="ai rag" scheme="https://forgetfulengineer.github.io/tags/ai-rag/"/>
@@ -265,9 +287,9 @@
     <category term="Backend" scheme="https://forgetfulengineer.github.io/categories/Backend/"/>
     <category term="Nodejs" scheme="https://forgetfulengineer.github.io/categories/Backend/Nodejs/"/>
     <category term="backend" scheme="https://forgetfulengineer.github.io/tags/backend/"/>
+    <category term="nodejs" scheme="https://forgetfulengineer.github.io/tags/nodejs/"/>
     <category term="javascript" scheme="https://forgetfulengineer.github.io/tags/javascript/"/>
     <category term="js" scheme="https://forgetfulengineer.github.io/tags/js/"/>
-    <category term="nodejs" scheme="https://forgetfulengineer.github.io/tags/nodejs/"/>
     <category term="cjs" scheme="https://forgetfulengineer.github.io/tags/cjs/"/>
     <category term="esm" scheme="https://forgetfulengineer.github.io/tags/esm/"/>
     <id>https://forgetfulengineer.github.io/Backend/Nodejs/-cjs-vs-esm-migration-guide/</id>
@@ -336,8 +358,8 @@
       <email>thatforgetfulengineer@gmail.com</email>
     </author>
     <category term="Other" scheme="https://forgetfulengineer.github.io/categories/Other/"/>
-    <category term="backend" scheme="https://forgetfulengineer.github.io/tags/backend/"/>
     <category term="frontend" scheme="https://forgetfulengineer.github.io/tags/frontend/"/>
+    <category term="backend" scheme="https://forgetfulengineer.github.io/tags/backend/"/>
     <category term="system" scheme="https://forgetfulengineer.github.io/tags/system/"/>
     <category term="develop" scheme="https://forgetfulengineer.github.io/tags/develop/"/>
     <category term="devops" scheme="https://forgetfulengineer.github.io/tags/devops/"/>
@@ -357,8 +379,8 @@
     <category term="Other" scheme="https://forgetfulengineer.github.io/categories/Other/"/>
     <category term="system" scheme="https://forgetfulengineer.github.io/tags/system/"/>
     <category term="tool" scheme="https://forgetfulengineer.github.io/tags/tool/"/>
-    <category term="google" scheme="https://forgetfulengineer.github.io/tags/google/"/>
     <category term="netlify" scheme="https://forgetfulengineer.github.io/tags/netlify/"/>
+    <category term="google" scheme="https://forgetfulengineer.github.io/tags/google/"/>
     <category term="develop" scheme="https://forgetfulengineer.github.io/tags/develop/"/>
     <id>https://forgetfulengineer.github.io/Other/analyzing-five-cloud-service-models/</id>
     <link href="https://forgetfulengineer.github.io/Other/analyzing-five-cloud-service-models/"/>
@@ -366,23 +388,5 @@
     <summary>1.定義五大雲端服務模型（IaaS、CaaS、PaaS、FaaS、SaaS）的核心架構 2.區分各服務硬體、虛擬化、作業系統、應用程式等層級的管理歸屬 3.各服務模型的代表性產品、管理複雜度及適用場景【Develop】</summary>
     <title>【Develop】解析五大雲端服務模型</title>
     <updated>2026-03-23T08:21:57.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>健忘工程師</name>
-      <email>thatforgetfulengineer@gmail.com</email>
-    </author>
-    <category term="Other" scheme="https://forgetfulengineer.github.io/categories/Other/"/>
-    <category term="Tool" scheme="https://forgetfulengineer.github.io/categories/Other/Tool/"/>
-    <category term="tool" scheme="https://forgetfulengineer.github.io/tags/tool/"/>
-    <category term="google" scheme="https://forgetfulengineer.github.io/tags/google/"/>
-    <category term="ai" scheme="https://forgetfulengineer.github.io/tags/ai/"/>
-    <category term="gemini" scheme="https://forgetfulengineer.github.io/tags/gemini/"/>
-    <id>https://forgetfulengineer.github.io/Other/Tool/build-running-pace-app-with-gemini-canvas/</id>
-    <link href="https://forgetfulengineer.github.io/Other/Tool/build-running-pace-app-with-gemini-canvas/"/>
-    <published>2026-03-05T02:46:47.000Z</published>
-    <summary>1.簡潔、無需付費的跑步配速工具 2.自訂配速目標與語音回報 3.即時配速與時間儀表板 4.訓練總結，平均配速分、每公里分段數據表格 5.跑步配速助手使用教學 6.web app 的背景執行限制【Tool】</summary>
-    <title>【Tool】使用 Gemini Canvas 製作跑步配速 APP</title>
-    <updated>2026-03-05T02:46:47.000Z</updated>
   </entry>
 </feed>
